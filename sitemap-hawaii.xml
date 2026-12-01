@@ -35,10 +35,12 @@
   <url><loc>https://uslist.info/hawaii/aiea/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/home-services/electricians/</loc></url>
+  <url><loc>https://uslist.info/hawaii/aiea/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/home-services/landscaping/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/home-services/repair-shops/</loc></url>
+  <url><loc>https://uslist.info/hawaii/aiea/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/professional/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/hawaii/aiea/professional/coworking/</loc></url>
@@ -118,7 +120,6 @@
   <url><loc>https://uslist.info/hawaii/captain-cook/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/hawaii/captain-cook/shopping/</loc></url>
   <url><loc>https://uslist.info/hawaii/captain-cook/shopping/books-music/</loc></url>
-  <url><loc>https://uslist.info/hawaii/captain-cook/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/hawaii/captain-cook/shopping/sporting-goods/</loc></url>
   <url><loc>https://uslist.info/hawaii/captain-cook/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/captain-cook/travel-leisure/arts-entertainment/</loc></url>
@@ -195,6 +196,66 @@
   <url><loc>https://uslist.info/hawaii/ewa-beach/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/hawaii/ewa-beach/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/ewa-beach/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/food-drink/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/food-drink/coffee-cafes/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/professional/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/shopping/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/hawaii/h-naunau-n-p-opo-o/travel-leisure/hotels/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/food-drink/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/food-drink/coffee-cafes/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/health/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/health/doctors/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/professional/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/shopping/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/shopping/art-craft-supplies/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/travel-leisure/hotels/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hana/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/automotive/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/financial-legal/real-estate/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/bakeries-desserts/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/bars-nightlife/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/coffee-cafes/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/liquor-stores/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/health/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/professional/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/professional/photography/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/shopping/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/shopping/clothing/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/shopping/gifts-florists/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/shopping/jewelry/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/shopping/sporting-goods/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hanalei/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/hawaii/hanapepe/</loc></url>
   <url><loc>https://uslist.info/hawaii/hanapepe/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/hanapepe/food-drink/fast-food/</loc></url>
@@ -208,6 +269,28 @@
   <url><loc>https://uslist.info/hawaii/hanapepe/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/hawaii/hanapepe/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/hanapepe/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/food-drink/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/health/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/professional/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/shopping/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/shopping/books-music/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/shopping/clothing/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/shopping/gifts-florists/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/shopping/jewelry/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/hawaii/hau-ula/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/hawaii/hawaiian-ocean-view/</loc></url>
   <url><loc>https://uslist.info/hawaii/hawaiian-ocean-view/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/hawaiian-ocean-view/food-drink/grocery/</loc></url>
@@ -404,12 +487,9 @@
   <url><loc>https://uslist.info/hawaii/k-ne-ohe/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/hawaii/k-ne-ohe/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/beauty-wellness/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/food-drink/coffee-cafes/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/health/</loc></url>
@@ -418,15 +498,8 @@
   <url><loc>https://uslist.info/hawaii/kahuku/professional/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/professional/nonprofits/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/shopping/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/shopping/art-craft-supplies/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/shopping/books-music/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/shopping/clothing/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/shopping/furniture-home/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/shopping/gifts-florists/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/shopping/jewelry/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kahuku/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/hawaii/kahuku/travel-leisure/recreation/</loc></url>
@@ -517,6 +590,25 @@
   <url><loc>https://uslist.info/hawaii/kalaheo/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/kalaheo/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/hawaii/kalaheo/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/beauty-wellness/spas-massage/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/food-drink/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/food-drink/coffee-cafes/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/health/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/health/hospitals/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/home-services/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/home-services/contractors/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/professional/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/shopping/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/shopping/clothing/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/travel-leisure/hotels/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapa-a/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/automotive/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/automotive/auto-parts/</loc></url>
@@ -539,6 +631,7 @@
   <url><loc>https://uslist.info/hawaii/kapolei/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/home-services/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/home-services/electricians/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kapolei/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/professional/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/professional/nonprofits/</loc></url>
@@ -556,20 +649,15 @@
   <url><loc>https://uslist.info/hawaii/kapolei/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/hawaii/kapolei/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kaunakakai/automotive/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kaunakakai/automotive/car-rental/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/food-drink/bakeries-desserts/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kaunakakai/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/health/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/professional/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/professional/nonprofits/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kaunakakai/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/shopping/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kaunakakai/shopping/books-music/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/kaunakakai/travel-leisure/arts-entertainment/</loc></url>
@@ -617,28 +705,15 @@
   <url><loc>https://uslist.info/hawaii/kihei/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/hawaii/kihei/travel-leisure/vacation-rentals/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/automotive/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/automotive/gas-stations/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/beauty-wellness/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/beauty-wellness/hair-beauty/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/financial-legal/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/financial-legal/banks/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/food-drink/coffee-cafes/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/food-drink/grocery/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/food-drink/restaurants/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/health/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/professional/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/professional/nonprofits/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/shopping/</loc></url>
-  <url><loc>https://uslist.info/hawaii/kilauea/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/hawaii/kilauea/travel-leisure/hotels/</loc></url>
@@ -662,12 +737,27 @@
   <url><loc>https://uslist.info/hawaii/koloa/professional/photography/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/shopping/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/shopping/clothing/</loc></url>
+  <url><loc>https://uslist.info/hawaii/koloa/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/shopping/sporting-goods/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/hawaii/koloa/travel-leisure/hotels/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/automotive/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/automotive/car-rental/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/food-drink/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/food-drink/coffee-cafes/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/professional/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/shopping/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/shopping/books-music/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/hawaii/kualapu-u/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/hawaii/kula/</loc></url>
   <url><loc>https://uslist.info/hawaii/kula/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/kula/food-drink/restaurants/</loc></url>
@@ -1068,6 +1158,7 @@
   <url><loc>https://uslist.info/hawaii/wai-anae/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/hawaii/wai-anae/home-services/</loc></url>
   <url><loc>https://uslist.info/hawaii/wai-anae/home-services/cleaning-laundry/</loc></url>
+  <url><loc>https://uslist.info/hawaii/wai-anae/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/hawaii/wai-anae/professional/</loc></url>
   <url><loc>https://uslist.info/hawaii/wai-anae/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/hawaii/wai-anae/professional/nonprofits/</loc></url>
@@ -1161,26 +1252,17 @@
   <url><loc>https://uslist.info/hawaii/wailea/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailea/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/beauty-wellness/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/food-drink/coffee-cafes/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/food-drink/restaurants/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/health/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/home-services/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/professional/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/professional/civic-government/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/professional/nonprofits/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/shopping/</loc></url>
-  <url><loc>https://uslist.info/hawaii/wailua/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/hawaii/wailua/travel-leisure/arts-entertainment/</loc></url>
@@ -1246,7 +1328,6 @@
   <url><loc>https://uslist.info/hawaii/waimea/food-drink/</loc></url>
   <url><loc>https://uslist.info/hawaii/waimea/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/hawaii/waimea/food-drink/fast-food/</loc></url>
-  <url><loc>https://uslist.info/hawaii/waimea/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/hawaii/waimea/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/hawaii/waimea/health/</loc></url>
   <url><loc>https://uslist.info/hawaii/waimea/health/hospitals/</loc></url>
