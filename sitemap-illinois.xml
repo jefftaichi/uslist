@@ -77,6 +77,7 @@
   <url><loc>https://uslist.info/illinois/algonquin/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/algonquin/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/algonquin/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/algonquin/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/algonquin/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/algonquin/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/algonquin/food-drink/</loc></url>
@@ -358,6 +359,7 @@
   <url><loc>https://uslist.info/illinois/auburn/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/auburn/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/auburn/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/auburn/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/auburn/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/auburn/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/auburn/travel-leisure/recreation/</loc></url>
@@ -420,6 +422,7 @@
   <url><loc>https://uslist.info/illinois/barrington/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/illinois/barrington/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/barrington/beauty-wellness/gyms-fitness/</loc></url>
+  <url><loc>https://uslist.info/illinois/barrington/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/barrington/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/barrington/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/barrington/financial-legal/banks/</loc></url>
@@ -576,6 +579,7 @@
   <url><loc>https://uslist.info/illinois/beach-park/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/beach-park/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/food-drink/fast-food/</loc></url>
@@ -583,6 +587,7 @@
   <url><loc>https://uslist.info/illinois/beach-park/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/beach-park/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/home-services/</loc></url>
@@ -591,6 +596,7 @@
   <url><loc>https://uslist.info/illinois/beach-park/home-services/painters/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/beach-park/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/beach-park/shopping/department-stores/</loc></url>
@@ -814,13 +820,13 @@
   <url><loc>https://uslist.info/illinois/benton/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/home-services/</loc></url>
-  <url><loc>https://uslist.info/illinois/benton/home-services/landscaping/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/benton/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/benton/travel-leisure/recreation/</loc></url>
@@ -850,6 +856,7 @@
   <url><loc>https://uslist.info/illinois/berwyn/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/berwyn/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/financial-legal/insurance/</loc></url>
@@ -881,7 +888,6 @@
   <url><loc>https://uslist.info/illinois/berwyn/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/shopping/</loc></url>
-  <url><loc>https://uslist.info/illinois/berwyn/shopping/bikes/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/shopping/books-music/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/berwyn/shopping/clothing/</loc></url>
@@ -905,6 +911,7 @@
   <url><loc>https://uslist.info/illinois/bethalto/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/bethalto/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/food-drink/bakeries-desserts/</loc></url>
@@ -919,6 +926,7 @@
   <url><loc>https://uslist.info/illinois/bethalto/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/bethalto/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/bethalto/professional/civic-government/</loc></url>
@@ -1095,6 +1103,7 @@
   <url><loc>https://uslist.info/illinois/bolingbrook/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/bolingbrook/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/food-drink/bakeries-desserts/</loc></url>
@@ -1129,6 +1138,7 @@
   <url><loc>https://uslist.info/illinois/bolingbrook/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/illinois/bolingbrook/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/bolingbrook/shopping/pet-stores/</loc></url>
@@ -1204,6 +1214,7 @@
   <url><loc>https://uslist.info/illinois/bourbonnais/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/bourbonnais/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/bourbonnais/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/bourbonnais/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/bourbonnais/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/bourbonnais/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/bourbonnais/professional/civic-government/</loc></url>
@@ -1236,6 +1247,8 @@
   <url><loc>https://uslist.info/illinois/bradley/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/bradley/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/bradley/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/illinois/bradley/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/bradley/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/bradley/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/bradley/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/bradley/professional/coworking/</loc></url>
@@ -1567,6 +1580,7 @@
   <url><loc>https://uslist.info/illinois/burr-ridge/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/burr-ridge/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/burr-ridge/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/burr-ridge/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/burr-ridge/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/burr-ridge/health/optometrists/</loc></url>
   <url><loc>https://uslist.info/illinois/burr-ridge/health/pharmacies/</loc></url>
@@ -1659,6 +1673,8 @@
   <url><loc>https://uslist.info/illinois/calumet-city/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/illinois/calumet-city/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/calumet-city/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/calumet-city/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/calumet-city/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/calumet-city/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/calumet-city/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/calumet-city/financial-legal/banks/</loc></url>
@@ -1821,6 +1837,7 @@
   <url><loc>https://uslist.info/illinois/carbondale/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/carbondale/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/carbondale/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/carbondale/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/illinois/carbondale/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/illinois/carbondale/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/illinois/carbondale/home-services/other-home-services/</loc></url>
@@ -1895,25 +1912,36 @@
   <url><loc>https://uslist.info/illinois/carmi/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/automotive/auto-parts/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/automotive/car-wash/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/financial-legal/insurance/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/health/optometrists/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/professional/coworking/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/illinois/carmi/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/carmi/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/carol-stream/</loc></url>
   <url><loc>https://uslist.info/illinois/carol-stream/automotive/</loc></url>
@@ -1967,16 +1995,21 @@
   <url><loc>https://uslist.info/illinois/carol-stream/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/carpentersville/automotive/auto-parts/</loc></url>
+  <url><loc>https://uslist.info/illinois/carpentersville/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/illinois/carpentersville/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/carpentersville/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/carpentersville/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/carpentersville/shopping/department-stores/</loc></url>
@@ -2188,6 +2221,7 @@
   <url><loc>https://uslist.info/illinois/champaign/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/champaign/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/illinois/champaign/home-services/contractors/</loc></url>
+  <url><loc>https://uslist.info/illinois/champaign/home-services/electricians/</loc></url>
   <url><loc>https://uslist.info/illinois/champaign/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/illinois/champaign/home-services/landscaping/</loc></url>
   <url><loc>https://uslist.info/illinois/champaign/home-services/movers-storage/</loc></url>
@@ -2340,6 +2374,7 @@
   <url><loc>https://uslist.info/illinois/cherry-valley/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/cherry-valley/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/cherry-valley/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/cherry-valley/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/cherry-valley/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/cherry-valley/health/</loc></url>
   <url><loc>https://uslist.info/illinois/cherry-valley/health/dentists/</loc></url>
@@ -2590,6 +2625,7 @@
   <url><loc>https://uslist.info/illinois/cicero/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/financial-legal/lawyers/</loc></url>
+  <url><loc>https://uslist.info/illinois/cicero/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/food-drink/bars-nightlife/</loc></url>
@@ -2603,6 +2639,7 @@
   <url><loc>https://uslist.info/illinois/cicero/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/health/optometrists/</loc></url>
+  <url><loc>https://uslist.info/illinois/cicero/health/other-health/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/home-services/</loc></url>
@@ -2617,6 +2654,7 @@
   <url><loc>https://uslist.info/illinois/cicero/professional/employment/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/professional/it-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/cicero/professional/marketing-agencies/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/professional/printing-signs/</loc></url>
@@ -2641,6 +2679,7 @@
   <url><loc>https://uslist.info/illinois/cicero/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/cicero/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/illinois/cicero/travel-leisure/travel-agents/</loc></url>
   <url><loc>https://uslist.info/illinois/clarendon-hills/</loc></url>
   <url><loc>https://uslist.info/illinois/clarendon-hills/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/clarendon-hills/automotive/auto-repair/</loc></url>
@@ -2733,6 +2772,7 @@
   <url><loc>https://uslist.info/illinois/coal-valley/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/coal-valley/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/coal-valley/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/illinois/coal-valley/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/coal-valley/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/coal-valley/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/coal-valley/shopping/department-stores/</loc></url>
@@ -3055,6 +3095,7 @@
   <url><loc>https://uslist.info/illinois/creve-coeur/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/illinois/creve-coeur/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/home-services/cleaning-laundry/</loc></url>
@@ -3062,10 +3103,13 @@
   <url><loc>https://uslist.info/illinois/creve-coeur/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/professional/other-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/creve-coeur/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/creve-coeur/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/creve-coeur/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/illinois/creve-coeur/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/crystal-lake/</loc></url>
   <url><loc>https://uslist.info/illinois/crystal-lake/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/crystal-lake/automotive/auto-parts/</loc></url>
@@ -3123,10 +3167,12 @@
   <url><loc>https://uslist.info/illinois/crystal-lake/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/danville/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/danville/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/food-drink/coffee-cafes/</loc></url>
@@ -3134,9 +3180,11 @@
   <url><loc>https://uslist.info/illinois/danville/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/danville/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/illinois/danville/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/illinois/danville/home-services/other-home-services/</loc></url>
@@ -3165,6 +3213,7 @@
   <url><loc>https://uslist.info/illinois/darien/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/darien/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/darien/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/darien/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/darien/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/darien/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/darien/food-drink/bars-nightlife/</loc></url>
@@ -3197,6 +3246,17 @@
   <url><loc>https://uslist.info/illinois/darien/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/darien/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/darien/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/health/veterinarians/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/professional/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/davis-junction/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/decatur/</loc></url>
   <url><loc>https://uslist.info/illinois/decatur/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/decatur/automotive/auto-repair/</loc></url>
@@ -3287,6 +3347,7 @@
   <url><loc>https://uslist.info/illinois/deerfield/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/deerfield/shopping/pet-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/deerfield/shopping/shoes/</loc></url>
+  <url><loc>https://uslist.info/illinois/deerfield/shopping/sporting-goods/</loc></url>
   <url><loc>https://uslist.info/illinois/deerfield/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/deerfield/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/deerfield/travel-leisure/recreation/</loc></url>
@@ -3473,6 +3534,7 @@
   <url><loc>https://uslist.info/illinois/dolton/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/dolton/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/dolton/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/dolton/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/dolton/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/dolton/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/dolton/financial-legal/accountants/</loc></url>
@@ -3536,6 +3598,7 @@
   <url><loc>https://uslist.info/illinois/downers-grove/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/illinois/downers-grove/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/financial-legal/insurance/</loc></url>
@@ -3563,6 +3626,7 @@
   <url><loc>https://uslist.info/illinois/downers-grove/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/professional/it-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/downers-grove/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/downers-grove/shopping/art-craft-supplies/</loc></url>
@@ -3686,8 +3750,10 @@
   <url><loc>https://uslist.info/illinois/east-alton/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/east-dundee/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/illinois/east-dundee/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/beauty-wellness/hair-beauty/</loc></url>
@@ -3695,6 +3761,7 @@
   <url><loc>https://uslist.info/illinois/east-dundee/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/illinois/east-dundee/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/home-services/other-home-services/</loc></url>
@@ -3713,6 +3780,7 @@
   <url><loc>https://uslist.info/illinois/east-dundee/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/east-dundee/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/illinois/east-dundee/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/automotive/auto-repair/</loc></url>
@@ -3733,7 +3801,6 @@
   <url><loc>https://uslist.info/illinois/east-moline/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/professional/nonprofits/</loc></url>
-  <url><loc>https://uslist.info/illinois/east-moline/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/east-moline/shopping/electronics/</loc></url>
@@ -3765,9 +3832,12 @@
   <url><loc>https://uslist.info/illinois/east-peoria/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/east-peoria/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/shopping/electronics/</loc></url>
+  <url><loc>https://uslist.info/illinois/east-peoria/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/illinois/east-peoria/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/shopping/shoes/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/east-peoria/travel-leisure/</loc></url>
@@ -4042,6 +4112,7 @@
   <url><loc>https://uslist.info/illinois/elgin/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/elgin/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/financial-legal/real-estate/</loc></url>
@@ -4083,6 +4154,7 @@
   <url><loc>https://uslist.info/illinois/elgin/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/elgin/shopping/pet-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/elgin/travel-leisure/arts-entertainment/</loc></url>
@@ -4167,6 +4239,7 @@
   <url><loc>https://uslist.info/illinois/elmhurst/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/elmhurst/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/elmhurst/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/elmhurst/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/elmhurst/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/elmhurst/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/elmhurst/health/veterinarians/</loc></url>
@@ -4539,6 +4612,7 @@
   <url><loc>https://uslist.info/illinois/fairview-heights/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/flora/</loc></url>
   <url><loc>https://uslist.info/illinois/flora/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/flora/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/flora/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/flora/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/flora/health/</loc></url>
@@ -4547,6 +4621,8 @@
   <url><loc>https://uslist.info/illinois/flora/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/flora/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/flora/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/illinois/flora/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/illinois/flora/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/flossmoor/</loc></url>
   <url><loc>https://uslist.info/illinois/flossmoor/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/flossmoor/automotive/auto-repair/</loc></url>
@@ -4737,6 +4813,7 @@
   <url><loc>https://uslist.info/illinois/frankfort/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/frankfort/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/frankfort/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/frankfort/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/frankfort/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/frankfort/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/frankfort/home-services/</loc></url>
@@ -4821,6 +4898,8 @@
   <url><loc>https://uslist.info/illinois/freeport/health/</loc></url>
   <url><loc>https://uslist.info/illinois/freeport/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/freeport/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/illinois/freeport/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/freeport/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/freeport/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/freeport/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/freeport/professional/nonprofits/</loc></url>
@@ -4845,6 +4924,7 @@
   <url><loc>https://uslist.info/illinois/fulton/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/fulton/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/fulton/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/fulton/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/fulton/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/fulton/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/fulton/food-drink/grocery/</loc></url>
@@ -5206,6 +5286,7 @@
   <url><loc>https://uslist.info/illinois/glen-carbon/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-carbon/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-carbon/professional/coworking/</loc></url>
+  <url><loc>https://uslist.info/illinois/glen-carbon/professional/employment/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-carbon/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-carbon/professional/it-services/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-carbon/professional/nonprofits/</loc></url>
@@ -5245,6 +5326,7 @@
   <url><loc>https://uslist.info/illinois/glen-ellyn/health/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/health/doctors/</loc></url>
+  <url><loc>https://uslist.info/illinois/glen-ellyn/health/optometrists/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/home-services/painters/</loc></url>
@@ -5254,6 +5336,7 @@
   <url><loc>https://uslist.info/illinois/glen-ellyn/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/glen-ellyn/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/glen-ellyn/shopping/hardware-garden/</loc></url>
@@ -5312,6 +5395,7 @@
   <url><loc>https://uslist.info/illinois/glendale-heights/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/glendale-heights/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/glendale-heights/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/glendale-heights/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/glendale-heights/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/glendale-heights/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/glendale-heights/health/pharmacies/</loc></url>
@@ -5358,7 +5442,6 @@
   <url><loc>https://uslist.info/illinois/glenview/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/glenview/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/glenview/health/hospitals/</loc></url>
-  <url><loc>https://uslist.info/illinois/glenview/health/other-health/</loc></url>
   <url><loc>https://uslist.info/illinois/glenview/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/glenview/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/glenview/home-services/</loc></url>
@@ -5497,6 +5580,7 @@
   <url><loc>https://uslist.info/illinois/grayslake/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/grayslake/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/grayslake/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/illinois/grayslake/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/illinois/grayslake/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/grayslake/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/grayslake/shopping/bikes/</loc></url>
@@ -5543,7 +5627,6 @@
   <url><loc>https://uslist.info/illinois/greenville/health/optometrists/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/home-services/landscaping/</loc></url>
-  <url><loc>https://uslist.info/illinois/greenville/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/professional/civic-government/</loc></url>
@@ -5556,21 +5639,25 @@
   <url><loc>https://uslist.info/illinois/greenville/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/shopping/hardware-garden/</loc></url>
-  <url><loc>https://uslist.info/illinois/greenville/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/greenville/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/greenville/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/gurnee/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/illinois/gurnee/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/gurnee/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/gurnee/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/food-drink/</loc></url>
@@ -5587,6 +5674,7 @@
   <url><loc>https://uslist.info/illinois/gurnee/health/other-health/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/gurnee/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/gurnee/professional/civic-government/</loc></url>
@@ -5750,6 +5838,7 @@
   <url><loc>https://uslist.info/illinois/harrisburg/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/harrisburg/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/harrisburg/professional/coworking/</loc></url>
+  <url><loc>https://uslist.info/illinois/harrisburg/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/harrisburg/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/harrisburg/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/illinois/harrisburg/professional/printing-signs/</loc></url>
@@ -5773,9 +5862,13 @@
   <url><loc>https://uslist.info/illinois/harvard/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/financial-legal/insurance/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/food-drink/bakeries-desserts/</loc></url>
@@ -5803,11 +5896,16 @@
   <url><loc>https://uslist.info/illinois/harvard/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/professional/other-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/shopping/cannabis-vape/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/shopping/jewelry/</loc></url>
+  <url><loc>https://uslist.info/illinois/harvard/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/harvard/travel-leisure/hotels/</loc></url>
@@ -6011,6 +6109,18 @@
   <url><loc>https://uslist.info/illinois/herrin/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/herrin/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/herrin/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/food-drink/coffee-cafes/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/home-services/other-home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/professional/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/illinois/heyworth/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/hickory-hills/</loc></url>
   <url><loc>https://uslist.info/illinois/hickory-hills/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/hickory-hills/automotive/auto-parts/</loc></url>
@@ -6061,6 +6171,7 @@
   <url><loc>https://uslist.info/illinois/highland-park/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/highland-park/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/highland-park/financial-legal/financial-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/highland-park/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/highland-park/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/highland-park/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/highland-park/food-drink/bars-nightlife/</loc></url>
@@ -6199,6 +6310,8 @@
   <url><loc>https://uslist.info/illinois/hillside/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/hillside/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/hinsdale/</loc></url>
+  <url><loc>https://uslist.info/illinois/hinsdale/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/hinsdale/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/hinsdale/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/hinsdale/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/hinsdale/financial-legal/lawyers/</loc></url>
@@ -6252,6 +6365,7 @@
   <url><loc>https://uslist.info/illinois/hoffman-estates/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/hoffman-estates/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/hoffman-estates/home-services/cleaning-laundry/</loc></url>
+  <url><loc>https://uslist.info/illinois/hoffman-estates/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/hoffman-estates/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/hoffman-estates/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/hoffman-estates/professional/civic-government/</loc></url>
@@ -6578,6 +6692,7 @@
   <url><loc>https://uslist.info/illinois/itasca/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/illinois/itasca/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/financial-legal/</loc></url>
@@ -6605,6 +6720,7 @@
   <url><loc>https://uslist.info/illinois/itasca/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/illinois/itasca/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/itasca/travel-leisure/arts-entertainment/</loc></url>
@@ -6623,6 +6739,7 @@
   <url><loc>https://uslist.info/illinois/jacksonville/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/jacksonville/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/jacksonville/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/jacksonville/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/jacksonville/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/jacksonville/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/jacksonville/home-services/</loc></url>
@@ -6797,6 +6914,8 @@
   <url><loc>https://uslist.info/illinois/kenilworth/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/illinois/kenilworth/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/kenilworth/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/financial-legal/insurance/</loc></url>
@@ -6818,6 +6937,7 @@
   <url><loc>https://uslist.info/illinois/kenilworth/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/kenilworth/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/kenilworth/shopping/thrift-antiques/</loc></url>
@@ -6839,6 +6959,7 @@
   <url><loc>https://uslist.info/illinois/kewanee/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/kewanee/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/kewanee/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/kewanee/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/kewanee/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/kewanee/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/kewanee/shopping/hardware-garden/</loc></url>
@@ -6852,6 +6973,8 @@
   <url><loc>https://uslist.info/illinois/kickapoo/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/kickapoo/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/kickapoo/beauty-wellness/gyms-fitness/</loc></url>
+  <url><loc>https://uslist.info/illinois/kickapoo/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/kickapoo/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/kickapoo/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/kickapoo/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/kickapoo/food-drink/bars-nightlife/</loc></url>
@@ -6947,6 +7070,7 @@
   <url><loc>https://uslist.info/illinois/la-grange-park/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/la-grange-park/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/la-grange-park/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/illinois/la-grange-park/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/la-grange-park/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/la-grange-park/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/la-grange-park/shopping/hardware-garden/</loc></url>
@@ -7052,6 +7176,7 @@
   <url><loc>https://uslist.info/illinois/lake-bluff/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-bluff/shopping/bikes/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-bluff/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/lake-bluff/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-bluff/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-bluff/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-bluff/travel-leisure/hotels/</loc></url>
@@ -7193,6 +7318,7 @@
   <url><loc>https://uslist.info/illinois/lake-zurich/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/illinois/lake-zurich/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/financial-legal/banks/</loc></url>
@@ -7229,6 +7355,7 @@
   <url><loc>https://uslist.info/illinois/lake-zurich/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/illinois/lake-zurich/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/shopping/pet-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/lake-zurich/shopping/thrift-antiques/</loc></url>
@@ -7450,8 +7577,10 @@
   <url><loc>https://uslist.info/illinois/libertyville/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/libertyville/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/libertyville/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/illinois/libertyville/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/libertyville/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/libertyville/shopping/jewelry/</loc></url>
+  <url><loc>https://uslist.info/illinois/libertyville/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/libertyville/shopping/shoes/</loc></url>
   <url><loc>https://uslist.info/illinois/libertyville/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/libertyville/travel-leisure/arts-entertainment/</loc></url>
@@ -7496,6 +7625,7 @@
   <url><loc>https://uslist.info/illinois/lincolnshire/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/lincolnshire/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/lincolnshire/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/lincolnshire/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/lincolnshire/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/lincolnshire/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/lincolnshire/food-drink/coffee-cafes/</loc></url>
@@ -7842,6 +7972,7 @@
   <url><loc>https://uslist.info/illinois/loves-park/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/loves-park/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/loves-park/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/loves-park/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/loves-park/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/loves-park/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/loves-park/food-drink/fast-food/</loc></url>
@@ -8105,8 +8236,10 @@
   <url><loc>https://uslist.info/illinois/manhattan/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/manhattan/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/manhattan/food-drink/bakeries-desserts/</loc></url>
+  <url><loc>https://uslist.info/illinois/manhattan/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/manhattan/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/manhattan/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/manhattan/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/manhattan/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/manhattan/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/manhattan/professional/schools-education/</loc></url>
@@ -8239,6 +8372,7 @@
   <url><loc>https://uslist.info/illinois/marquette-heights/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/marquette-heights/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/illinois/marquette-heights/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/marquette-heights/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/marquette-heights/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/marquette-heights/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/marquette-heights/health/</loc></url>
@@ -8449,6 +8583,7 @@
   <url><loc>https://uslist.info/illinois/maywood/</loc></url>
   <url><loc>https://uslist.info/illinois/maywood/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/maywood/automotive/auto-parts/</loc></url>
+  <url><loc>https://uslist.info/illinois/maywood/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/maywood/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/maywood/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/maywood/beauty-wellness/hair-beauty/</loc></url>
@@ -8657,6 +8792,7 @@
   <url><loc>https://uslist.info/illinois/metropolis/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/metropolis/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/metropolis/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/metropolis/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/metropolis/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/metropolis/health/</loc></url>
   <url><loc>https://uslist.info/illinois/metropolis/health/hospitals/</loc></url>
@@ -8902,6 +9038,7 @@
   <url><loc>https://uslist.info/illinois/monee/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/monee/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/monee/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/monee/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/monee/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/monee/home-services/plumbers/</loc></url>
   <url><loc>https://uslist.info/illinois/monee/professional/</loc></url>
@@ -8978,7 +9115,6 @@
   <url><loc>https://uslist.info/illinois/montgomery/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/montgomery/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/montgomery/shopping/department-stores/</loc></url>
-  <url><loc>https://uslist.info/illinois/montgomery/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/montgomery/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/montgomery/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/montgomery/shopping/sporting-goods/</loc></url>
@@ -9001,11 +9137,14 @@
   <url><loc>https://uslist.info/illinois/monticello/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/monticello/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/monticello/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/monticello/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/monticello/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/monticello/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/monticello/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/monticello/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/moro/</loc></url>
+  <url><loc>https://uslist.info/illinois/moro/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/moro/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/moro/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/moro/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/morris/</loc></url>
@@ -9301,6 +9440,7 @@
   <url><loc>https://uslist.info/illinois/mount-vernon/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/mount-vernon/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/mount-vernon/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/illinois/mount-vernon/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/mount-vernon/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/mount-vernon/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/mount-vernon/travel-leisure/hotels/</loc></url>
@@ -9332,6 +9472,7 @@
   <url><loc>https://uslist.info/illinois/mundelein/</loc></url>
   <url><loc>https://uslist.info/illinois/mundelein/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/mundelein/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/illinois/mundelein/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/mundelein/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/mundelein/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/mundelein/beauty-wellness/hair-beauty/</loc></url>
@@ -9413,6 +9554,9 @@
   <url><loc>https://uslist.info/illinois/nameoki/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/nameoki/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/nameoki/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/nameoki/shopping/art-craft-supplies/</loc></url>
+  <url><loc>https://uslist.info/illinois/nameoki/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/nameoki/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/nameoki/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/nameoki/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/nameoki/travel-leisure/</loc></url>
@@ -9692,6 +9836,7 @@
   <url><loc>https://uslist.info/illinois/normal/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/normal/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/normal/home-services/landscaping/</loc></url>
+  <url><loc>https://uslist.info/illinois/normal/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/illinois/normal/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/normal/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/normal/professional/civic-government/</loc></url>
@@ -9931,6 +10076,7 @@
   <url><loc>https://uslist.info/illinois/northbrook/health/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/health/doctors/</loc></url>
+  <url><loc>https://uslist.info/illinois/northbrook/health/optometrists/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/home-services/hvac/</loc></url>
@@ -9946,7 +10092,6 @@
   <url><loc>https://uslist.info/illinois/northbrook/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/shopping/</loc></url>
-  <url><loc>https://uslist.info/illinois/northbrook/shopping/art-craft-supplies/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/shopping/bikes/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/northbrook/shopping/department-stores/</loc></url>
@@ -10726,6 +10871,7 @@
   <url><loc>https://uslist.info/illinois/palos-hills/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/palos-hills/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/palos-hills/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/palos-hills/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/palos-hills/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/palos-hills/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/palos-park/</loc></url>
@@ -10812,7 +10958,9 @@
   <url><loc>https://uslist.info/illinois/park-city/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/park-city/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/park-city/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/park-city/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/park-city/professional/employment/</loc></url>
+  <url><loc>https://uslist.info/illinois/park-city/professional/marketing-agencies/</loc></url>
   <url><loc>https://uslist.info/illinois/park-city/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/park-city/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/illinois/park-city/professional/printing-signs/</loc></url>
@@ -10980,6 +11128,7 @@
   <url><loc>https://uslist.info/illinois/peoria/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/illinois/peoria/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/peoria/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/illinois/peoria/automotive/car-rental/</loc></url>
   <url><loc>https://uslist.info/illinois/peoria/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/peoria/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/peoria/beauty-wellness/</loc></url>
@@ -11111,6 +11260,26 @@
   <url><loc>https://uslist.info/illinois/pinckneyville/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/pinckneyville/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/pinckneyville/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/financial-legal/real-estate/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/food-drink/bakeries-desserts/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/food-drink/coffee-cafes/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/professional/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/illinois/pingree-grove/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/pittsfield/</loc></url>
   <url><loc>https://uslist.info/illinois/pittsfield/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/pittsfield/automotive/auto-repair/</loc></url>
@@ -11405,6 +11574,7 @@
   <url><loc>https://uslist.info/illinois/prospect-heights/shopping/art-craft-supplies/</loc></url>
   <url><loc>https://uslist.info/illinois/prospect-heights/shopping/bikes/</loc></url>
   <url><loc>https://uslist.info/illinois/prospect-heights/shopping/cannabis-vape/</loc></url>
+  <url><loc>https://uslist.info/illinois/prospect-heights/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/prospect-heights/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/prospect-heights/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/prospect-heights/shopping/furniture-home/</loc></url>
@@ -11424,6 +11594,8 @@
   <url><loc>https://uslist.info/illinois/quincy/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/quincy/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/quincy/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/illinois/quincy/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/illinois/quincy/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/quincy/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/quincy/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/quincy/food-drink/bars-nightlife/</loc></url>
@@ -11540,8 +11712,8 @@
   <url><loc>https://uslist.info/illinois/red-bud/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/red-bud/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/red-bud/professional/other-services/</loc></url>
-  <url><loc>https://uslist.info/illinois/red-bud/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/red-bud/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/red-bud/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/red-bud/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/red-bud/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/red-bud/travel-leisure/recreation/</loc></url>
@@ -11957,6 +12129,7 @@
   <url><loc>https://uslist.info/illinois/rockford/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/rockford/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/financial-legal/accountants/</loc></url>
@@ -11977,7 +12150,6 @@
   <url><loc>https://uslist.info/illinois/rockford/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/health/pharmacies/</loc></url>
-  <url><loc>https://uslist.info/illinois/rockford/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/home-services/contractors/</loc></url>
@@ -12005,6 +12177,7 @@
   <url><loc>https://uslist.info/illinois/rockford/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/rockford/shopping/shoes/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/shopping/sporting-goods/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/rockford/travel-leisure/</loc></url>
@@ -12164,8 +12337,10 @@
   <url><loc>https://uslist.info/illinois/roscoe/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/roscoe/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/roscoe/home-services/cleaning-laundry/</loc></url>
+  <url><loc>https://uslist.info/illinois/roscoe/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/illinois/roscoe/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/illinois/roscoe/home-services/landscaping/</loc></url>
+  <url><loc>https://uslist.info/illinois/roscoe/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/illinois/roscoe/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/roscoe/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/roscoe/home-services/roofers/</loc></url>
@@ -12272,8 +12447,10 @@
   <url><loc>https://uslist.info/illinois/rosemont/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/rosemont/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/rosemont/shopping/electronics/</loc></url>
+  <url><loc>https://uslist.info/illinois/rosemont/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/rosemont/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/rosemont/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/rosemont/shopping/shoes/</loc></url>
   <url><loc>https://uslist.info/illinois/rosemont/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/rosemont/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/rosemont/travel-leisure/hotels/</loc></url>
@@ -12288,7 +12465,6 @@
   <url><loc>https://uslist.info/illinois/round-lake-beach/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/beauty-wellness/hair-beauty/</loc></url>
-  <url><loc>https://uslist.info/illinois/round-lake-beach/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/financial-legal/insurance/</loc></url>
@@ -12303,13 +12479,9 @@
   <url><loc>https://uslist.info/illinois/round-lake-beach/health/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/health/doctors/</loc></url>
-  <url><loc>https://uslist.info/illinois/round-lake-beach/health/other-health/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/home-services/cleaning-laundry/</loc></url>
-  <url><loc>https://uslist.info/illinois/round-lake-beach/home-services/movers-storage/</loc></url>
-  <url><loc>https://uslist.info/illinois/round-lake-beach/home-services/other-home-services/</loc></url>
-  <url><loc>https://uslist.info/illinois/round-lake-beach/home-services/plumbers/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/professional/nonprofits/</loc></url>
@@ -12320,12 +12492,40 @@
   <url><loc>https://uslist.info/illinois/round-lake-beach/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/shopping/electronics/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-beach/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/shopping/hardware-garden/</loc></url>
-  <url><loc>https://uslist.info/illinois/round-lake-beach/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-beach/travel-leisure/arts-entertainment/</loc></url>
-  <url><loc>https://uslist.info/illinois/round-lake-beach/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/automotive/auto-parts/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/beauty-wellness/gyms-fitness/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/beauty-wellness/spas-massage/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/food-drink/bakeries-desserts/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/food-drink/bars-nightlife/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/food-drink/liquor-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/health/other-health/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/home-services/movers-storage/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/home-services/other-home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/home-services/plumbers/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/professional/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/shopping/electronics/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/illinois/round-lake-heights/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-park/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-park/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/round-lake-park/automotive/auto-repair/</loc></url>
@@ -12473,11 +12673,13 @@
   <url><loc>https://uslist.info/illinois/sauk-village/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/illinois/sauk-village/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/sauk-village/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/sauk-village/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/sauk-village/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/sauk-village/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/illinois/sauk-village/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/sauk-village/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/sauk-village/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/sauk-village/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/savanna/</loc></url>
   <url><loc>https://uslist.info/illinois/savanna/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/savanna/automotive/auto-parts/</loc></url>
@@ -12607,9 +12809,12 @@
   <url><loc>https://uslist.info/illinois/schiller-park/automotive/car-rental/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/food-drink/bars-nightlife/</loc></url>
@@ -12624,18 +12829,23 @@
   <url><loc>https://uslist.info/illinois/schiller-park/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/home-services/other-home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/professional/it-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/shopping/electronics/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/shopping/shoes/</loc></url>
+  <url><loc>https://uslist.info/illinois/schiller-park/shopping/sporting-goods/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/schiller-park/travel-leisure/recreation/</loc></url>
@@ -12699,6 +12909,7 @@
   <url><loc>https://uslist.info/illinois/sherman/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/sherman/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/sherman/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/illinois/sherman/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/sherman/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/sherman/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/sherman/travel-leisure/recreation/</loc></url>
@@ -12728,6 +12939,7 @@
   <url><loc>https://uslist.info/illinois/shorewood/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/shorewood/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/shorewood/beauty-wellness/gyms-fitness/</loc></url>
+  <url><loc>https://uslist.info/illinois/shorewood/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/shorewood/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/shorewood/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/shorewood/financial-legal/insurance/</loc></url>
@@ -12774,6 +12986,7 @@
   <url><loc>https://uslist.info/illinois/silvis/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/food-drink/bars-nightlife/</loc></url>
+  <url><loc>https://uslist.info/illinois/silvis/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/food-drink/restaurants/</loc></url>
@@ -12788,7 +13001,6 @@
   <url><loc>https://uslist.info/illinois/silvis/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/shopping/electronics/</loc></url>
-  <url><loc>https://uslist.info/illinois/silvis/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/silvis/travel-leisure/recreation/</loc></url>
@@ -12863,6 +13075,7 @@
   <url><loc>https://uslist.info/illinois/sleepy-hollow/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/illinois/sleepy-hollow/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/beauty-wellness/gyms-fitness/</loc></url>
@@ -12887,6 +13100,7 @@
   <url><loc>https://uslist.info/illinois/sleepy-hollow/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/shopping/gifts-florists/</loc></url>
+  <url><loc>https://uslist.info/illinois/sleepy-hollow/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/sleepy-hollow/travel-leisure/hotels/</loc></url>
@@ -13012,6 +13226,7 @@
   <url><loc>https://uslist.info/illinois/south-elgin/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/south-elgin/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/illinois/south-elgin/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/south-elgin/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/illinois/south-elgin/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/south-elgin/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/south-elgin/professional/civic-government/</loc></url>
@@ -13237,6 +13452,7 @@
   <url><loc>https://uslist.info/illinois/springfield/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/springfield/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/springfield/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/illinois/springfield/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/springfield/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/springfield/shopping/pet-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/springfield/shopping/shoes/</loc></url>
@@ -13292,8 +13508,10 @@
   <url><loc>https://uslist.info/illinois/st-charles/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/st-charles/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/st-charles/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/illinois/st-charles/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/st-charles/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/st-charles/shopping/pet-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/st-charles/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/st-charles/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/st-charles/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/st-charles/travel-leisure/hotels/</loc></url>
@@ -13361,10 +13579,13 @@
   <url><loc>https://uslist.info/illinois/sterling/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/sterling/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/illinois/sterling/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/sterling/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/food-drink/fast-food/</loc></url>
@@ -13374,6 +13595,7 @@
   <url><loc>https://uslist.info/illinois/sterling/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/health/hospitals/</loc></url>
+  <url><loc>https://uslist.info/illinois/sterling/health/optometrists/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/sterling/home-services/other-home-services/</loc></url>
@@ -13601,12 +13823,15 @@
   <url><loc>https://uslist.info/illinois/sullivan/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/illinois/sullivan/home-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/sullivan/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/illinois/sullivan/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/sullivan/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/illinois/summit/</loc></url>
   <url><loc>https://uslist.info/illinois/summit/automotive/</loc></url>
@@ -13656,6 +13881,14 @@
   <url><loc>https://uslist.info/illinois/summit/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/summit/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/summit/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/food-drink/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/food-drink/bakeries-desserts/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/food-drink/liquor-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/professional/</loc></url>
+  <url><loc>https://uslist.info/illinois/sumner/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/swansea/</loc></url>
   <url><loc>https://uslist.info/illinois/swansea/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/swansea/automotive/auto-parts/</loc></url>
@@ -13698,9 +13931,11 @@
   <url><loc>https://uslist.info/illinois/sycamore/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/illinois/sycamore/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/illinois/sycamore/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/financial-legal/banks/</loc></url>
@@ -13712,6 +13947,7 @@
   <url><loc>https://uslist.info/illinois/sycamore/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/illinois/sycamore/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/health/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/health/dentists/</loc></url>
@@ -13724,6 +13960,7 @@
   <url><loc>https://uslist.info/illinois/sycamore/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/sycamore/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/professional/it-services/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/sycamore/professional/other-services/</loc></url>
@@ -13971,6 +14208,7 @@
   <url><loc>https://uslist.info/illinois/urbana/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/illinois/urbana/home-services/plumbers/</loc></url>
   <url><loc>https://uslist.info/illinois/urbana/home-services/repair-shops/</loc></url>
+  <url><loc>https://uslist.info/illinois/urbana/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/illinois/urbana/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/urbana/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/illinois/urbana/professional/coworking/</loc></url>
@@ -14033,6 +14271,7 @@
   <url><loc>https://uslist.info/illinois/vernon-hills/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/illinois/vernon-hills/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/illinois/vernon-hills/financial-legal/insurance/</loc></url>
+  <url><loc>https://uslist.info/illinois/vernon-hills/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/vernon-hills/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/vernon-hills/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/vernon-hills/food-drink/bars-nightlife/</loc></url>
@@ -14391,6 +14630,9 @@
   <url><loc>https://uslist.info/illinois/waukegan/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/financial-legal/accountants/</loc></url>
+  <url><loc>https://uslist.info/illinois/waukegan/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/waukegan/financial-legal/financial-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/waukegan/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/food-drink/bars-nightlife/</loc></url>
@@ -14399,6 +14641,7 @@
   <url><loc>https://uslist.info/illinois/waukegan/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/waukegan/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/home-services/</loc></url>
@@ -14409,9 +14652,12 @@
   <url><loc>https://uslist.info/illinois/waukegan/professional/employment/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/illinois/waukegan/professional/other-services/</loc></url>
+  <url><loc>https://uslist.info/illinois/waukegan/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/shopping/books-music/</loc></url>
+  <url><loc>https://uslist.info/illinois/waukegan/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/waukegan/shopping/electronics/</loc></url>
@@ -14460,6 +14706,7 @@
   <url><loc>https://uslist.info/illinois/west-dundee/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/west-dundee/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/illinois/west-dundee/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-dundee/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/west-dundee/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/west-dundee/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/west-dundee/beauty-wellness/gyms-fitness/</loc></url>
@@ -14509,12 +14756,16 @@
   <url><loc>https://uslist.info/illinois/west-frankfort/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/automotive/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-peoria/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-peoria/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/financial-legal/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-peoria/financial-legal/insurance/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-peoria/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/food-drink/bars-nightlife/</loc></url>
@@ -14524,6 +14775,7 @@
   <url><loc>https://uslist.info/illinois/west-peoria/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/health/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-peoria/health/dentists/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/health/doctors/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/health/optometrists/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/health/pharmacies/</loc></url>
@@ -14535,6 +14787,7 @@
   <url><loc>https://uslist.info/illinois/west-peoria/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-peoria/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/professional/other-services/</loc></url>
@@ -14546,6 +14799,7 @@
   <url><loc>https://uslist.info/illinois/west-peoria/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/illinois/west-peoria/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/west-peoria/shopping/pet-stores/</loc></url>
@@ -14581,7 +14835,6 @@
   <url><loc>https://uslist.info/illinois/westchester/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/westchester/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/westchester/professional/other-services/</loc></url>
-  <url><loc>https://uslist.info/illinois/westchester/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/westchester/shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/westchester/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/illinois/westchester/shopping/department-stores/</loc></url>
@@ -14628,12 +14881,13 @@
   <url><loc>https://uslist.info/illinois/westmont/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/illinois/westmont/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/financial-legal/</loc></url>
-  <url><loc>https://uslist.info/illinois/westmont/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/illinois/westmont/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/food-drink/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/food-drink/coffee-cafes/</loc></url>
@@ -14659,6 +14913,7 @@
   <url><loc>https://uslist.info/illinois/westmont/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/westmont/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/illinois/westmont/travel-leisure/recreation/</loc></url>
@@ -14711,6 +14966,7 @@
   <url><loc>https://uslist.info/illinois/wheaton/shopping/books-music/</loc></url>
   <url><loc>https://uslist.info/illinois/wheaton/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/illinois/wheaton/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/illinois/wheaton/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/illinois/wheaton/shopping/furniture-home/</loc></url>
   <url><loc>https://uslist.info/illinois/wheaton/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/illinois/wheaton/shopping/hardware-garden/</loc></url>
@@ -14838,7 +15094,6 @@
   <url><loc>https://uslist.info/illinois/wilmette/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/automotive/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/automotive/auto-repair/</loc></url>
-  <url><loc>https://uslist.info/illinois/wilmette/automotive/car-rental/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/beauty-wellness/</loc></url>
@@ -14868,12 +15123,14 @@
   <url><loc>https://uslist.info/illinois/wilmette/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/professional/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/illinois/wilmette/professional/coworking/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/shopping/</loc></url>
+  <url><loc>https://uslist.info/illinois/wilmette/shopping/art-craft-supplies/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/shopping/bikes/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/shopping/books-music/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/shopping/cannabis-vape/</loc></url>
@@ -14885,7 +15142,6 @@
   <url><loc>https://uslist.info/illinois/wilmette/shopping/jewelry/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/shopping/pet-stores/</loc></url>
-  <url><loc>https://uslist.info/illinois/wilmette/shopping/shoes/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/illinois/wilmette/travel-leisure/arts-entertainment/</loc></url>
