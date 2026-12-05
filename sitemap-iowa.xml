@@ -13,6 +13,7 @@
   <url><loc>https://uslist.info/iowa/adel/health/doctors/</loc></url>
   <url><loc>https://uslist.info/iowa/adel/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/adel/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/iowa/adel/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/iowa/adel/shopping/</loc></url>
   <url><loc>https://uslist.info/iowa/adel/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/adel/shopping/gifts-florists/</loc></url>
@@ -148,6 +149,7 @@
   <url><loc>https://uslist.info/iowa/ames/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/iowa/ames/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/iowa/ames/home-services/electricians/</loc></url>
+  <url><loc>https://uslist.info/iowa/ames/home-services/landscaping/</loc></url>
   <url><loc>https://uslist.info/iowa/ames/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/iowa/ames/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/iowa/ames/home-services/repair-shops/</loc></url>
@@ -341,6 +343,7 @@
   <url><loc>https://uslist.info/iowa/atlantic/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/iowa/atlantic/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/atlantic/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/iowa/atlantic/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/iowa/atlantic/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/iowa/atlantic/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/iowa/atlantic/shopping/</loc></url>
@@ -478,11 +481,14 @@
   <url><loc>https://uslist.info/iowa/burlington/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/iowa/burlington/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/health/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/health/dentists/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/health/doctors/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/iowa/burlington/home-services/</loc></url>
+  <url><loc>https://uslist.info/iowa/burlington/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/iowa/burlington/professional/nonprofits/</loc></url>
@@ -650,6 +656,7 @@
   <url><loc>https://uslist.info/iowa/cedar-falls/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/iowa/cedar-falls/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/iowa/cedar-falls/home-services/plumbers/</loc></url>
+  <url><loc>https://uslist.info/iowa/cedar-falls/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/iowa/cedar-falls/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/cedar-falls/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/iowa/cedar-falls/professional/coworking/</loc></url>
@@ -999,6 +1006,7 @@
   <url><loc>https://uslist.info/iowa/clive/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/clive/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/iowa/clive/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/iowa/clive/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/iowa/clive/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/iowa/clive/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/iowa/clive/food-drink/</loc></url>
@@ -1089,6 +1097,7 @@
   <url><loc>https://uslist.info/iowa/coralville/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/iowa/coralville/professional/photography/</loc></url>
   <url><loc>https://uslist.info/iowa/coralville/professional/printing-signs/</loc></url>
+  <url><loc>https://uslist.info/iowa/coralville/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/iowa/coralville/shopping/</loc></url>
   <url><loc>https://uslist.info/iowa/coralville/shopping/art-craft-supplies/</loc></url>
   <url><loc>https://uslist.info/iowa/coralville/shopping/clothing/</loc></url>
@@ -1621,8 +1630,10 @@
   <url><loc>https://uslist.info/iowa/eldora/home-services/</loc></url>
   <url><loc>https://uslist.info/iowa/eldora/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/iowa/eldora/home-services/contractors/</loc></url>
+  <url><loc>https://uslist.info/iowa/eldora/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/iowa/eldora/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/eldora/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/iowa/eldora/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/iowa/eldora/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/iowa/eldora/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/iowa/eldora/shopping/</loc></url>
@@ -1715,6 +1726,7 @@
   <url><loc>https://uslist.info/iowa/evansdale/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/financial-legal/accountants/</loc></url>
+  <url><loc>https://uslist.info/iowa/evansdale/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/food-drink/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/food-drink/coffee-cafes/</loc></url>
@@ -1731,6 +1743,7 @@
   <url><loc>https://uslist.info/iowa/evansdale/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/iowa/evansdale/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/shopping/</loc></url>
   <url><loc>https://uslist.info/iowa/evansdale/shopping/art-craft-supplies/</loc></url>
@@ -1910,6 +1923,7 @@
   <url><loc>https://uslist.info/iowa/glenwood/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/financial-legal/insurance/</loc></url>
+  <url><loc>https://uslist.info/iowa/glenwood/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/food-drink/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/food-drink/grocery/</loc></url>
@@ -1928,6 +1942,7 @@
   <url><loc>https://uslist.info/iowa/glenwood/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/shopping/furniture-home/</loc></url>
+  <url><loc>https://uslist.info/iowa/glenwood/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/iowa/glenwood/travel-leisure/arts-entertainment/</loc></url>
@@ -2003,6 +2018,7 @@
   <url><loc>https://uslist.info/iowa/grinnell/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/iowa/grinnell/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/health/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/health/dentists/</loc></url>
@@ -2014,8 +2030,9 @@
   <url><loc>https://uslist.info/iowa/grinnell/home-services/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/home-services/contractors/</loc></url>
+  <url><loc>https://uslist.info/iowa/grinnell/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/home-services/movers-storage/</loc></url>
-  <url><loc>https://uslist.info/iowa/grinnell/home-services/other-home-services/</loc></url>
+  <url><loc>https://uslist.info/iowa/grinnell/home-services/plumbers/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/professional/civic-government/</loc></url>
@@ -2031,6 +2048,7 @@
   <url><loc>https://uslist.info/iowa/grinnell/shopping/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/shopping/bikes/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/shopping/books-music/</loc></url>
+  <url><loc>https://uslist.info/iowa/grinnell/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/shopping/electronics/</loc></url>
@@ -2047,6 +2065,7 @@
   <url><loc>https://uslist.info/iowa/grinnell/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/iowa/grinnell/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/iowa/grinnell/travel-leisure/vacation-rentals/</loc></url>
   <url><loc>https://uslist.info/iowa/grundy-center/</loc></url>
   <url><loc>https://uslist.info/iowa/grundy-center/automotive/</loc></url>
   <url><loc>https://uslist.info/iowa/grundy-center/automotive/car-wash/</loc></url>
@@ -2131,6 +2150,8 @@
   <url><loc>https://uslist.info/iowa/hawarden/</loc></url>
   <url><loc>https://uslist.info/iowa/hawarden/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/hawarden/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/iowa/hawarden/food-drink/</loc></url>
+  <url><loc>https://uslist.info/iowa/hawarden/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/iowa/hawarden/health/</loc></url>
   <url><loc>https://uslist.info/iowa/hawarden/health/dentists/</loc></url>
   <url><loc>https://uslist.info/iowa/hawarden/health/doctors/</loc></url>
@@ -2832,13 +2853,14 @@
   <url><loc>https://uslist.info/iowa/marshalltown/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/iowa/marshalltown/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/food-drink/</loc></url>
+  <url><loc>https://uslist.info/iowa/marshalltown/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/health/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/health/doctors/</loc></url>
-  <url><loc>https://uslist.info/iowa/marshalltown/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/home-services/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/home-services/movers-storage/</loc></url>
@@ -2851,6 +2873,7 @@
   <url><loc>https://uslist.info/iowa/marshalltown/shopping/art-craft-supplies/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/shopping/electronics/</loc></url>
+  <url><loc>https://uslist.info/iowa/marshalltown/shopping/gifts-florists/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/iowa/marshalltown/shopping/shoes/</loc></url>
@@ -2890,6 +2913,7 @@
   <url><loc>https://uslist.info/iowa/mason-city/home-services/</loc></url>
   <url><loc>https://uslist.info/iowa/mason-city/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/iowa/mason-city/home-services/contractors/</loc></url>
+  <url><loc>https://uslist.info/iowa/mason-city/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/iowa/mason-city/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/iowa/mason-city/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/mason-city/professional/civic-government/</loc></url>
@@ -2957,6 +2981,8 @@
   <url><loc>https://uslist.info/iowa/missouri-valley/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/iowa/missouri-valley/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/</loc></url>
+  <url><loc>https://uslist.info/iowa/monticello/automotive/</loc></url>
+  <url><loc>https://uslist.info/iowa/monticello/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/food-drink/</loc></url>
@@ -2966,8 +2992,11 @@
   <url><loc>https://uslist.info/iowa/monticello/health/doctors/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/iowa/monticello/professional/funeral-services/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/iowa/monticello/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/iowa/monticello/shopping/</loc></url>
+  <url><loc>https://uslist.info/iowa/monticello/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/automotive/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/automotive/auto-repair/</loc></url>
@@ -2995,6 +3024,7 @@
   <url><loc>https://uslist.info/iowa/mount-pleasant/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/shopping/electronics/</loc></url>
+  <url><loc>https://uslist.info/iowa/mount-pleasant/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/iowa/mount-pleasant/travel-leisure/hotels/</loc></url>
@@ -3136,6 +3166,7 @@
   <url><loc>https://uslist.info/iowa/newton/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/iowa/newton/financial-legal/financial-services/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/financial-legal/insurance/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/food-drink/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/food-drink/bakeries-desserts/</loc></url>
@@ -3158,6 +3189,7 @@
   <url><loc>https://uslist.info/iowa/newton/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/shopping/</loc></url>
+  <url><loc>https://uslist.info/iowa/newton/shopping/books-music/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/shopping/electronics/</loc></url>
   <url><loc>https://uslist.info/iowa/newton/shopping/furniture-home/</loc></url>
@@ -3235,6 +3267,8 @@
   <url><loc>https://uslist.info/iowa/oelwein/</loc></url>
   <url><loc>https://uslist.info/iowa/oelwein/automotive/</loc></url>
   <url><loc>https://uslist.info/iowa/oelwein/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/iowa/oelwein/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/iowa/oelwein/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/iowa/oelwein/food-drink/</loc></url>
   <url><loc>https://uslist.info/iowa/oelwein/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/iowa/oelwein/food-drink/grocery/</loc></url>
@@ -4247,6 +4281,7 @@
   <url><loc>https://uslist.info/iowa/urbandale/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/iowa/urbandale/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/iowa/urbandale/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/iowa/urbandale/travel-leisure/vacation-rentals/</loc></url>
   <url><loc>https://uslist.info/iowa/vinton/</loc></url>
   <url><loc>https://uslist.info/iowa/vinton/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/vinton/financial-legal/real-estate/</loc></url>
@@ -4296,6 +4331,7 @@
   <url><loc>https://uslist.info/iowa/waterloo/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/iowa/waterloo/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/iowa/waterloo/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/iowa/waterloo/automotive/car-rental/</loc></url>
   <url><loc>https://uslist.info/iowa/waterloo/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/iowa/waterloo/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/iowa/waterloo/beauty-wellness/</loc></url>
@@ -4519,6 +4555,7 @@
   <url><loc>https://uslist.info/iowa/west-burlington/professional/</loc></url>
   <url><loc>https://uslist.info/iowa/west-burlington/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/iowa/west-burlington/professional/employment/</loc></url>
+  <url><loc>https://uslist.info/iowa/west-burlington/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/iowa/west-burlington/professional/printing-signs/</loc></url>
   <url><loc>https://uslist.info/iowa/west-burlington/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/iowa/west-burlington/shopping/</loc></url>
@@ -4722,7 +4759,6 @@
   <url><loc>https://uslist.info/iowa/winterset/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/iowa/winterset/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/iowa/winterset/beauty-wellness/hair-beauty/</loc></url>
-  <url><loc>https://uslist.info/iowa/winterset/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/iowa/winterset/financial-legal/</loc></url>
   <url><loc>https://uslist.info/iowa/winterset/financial-legal/accountants/</loc></url>
   <url><loc>https://uslist.info/iowa/winterset/financial-legal/banks/</loc></url>
