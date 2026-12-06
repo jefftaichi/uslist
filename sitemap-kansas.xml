@@ -200,6 +200,7 @@
   <url><loc>https://uslist.info/kansas/baldwin-city/</loc></url>
   <url><loc>https://uslist.info/kansas/baldwin-city/food-drink/</loc></url>
   <url><loc>https://uslist.info/kansas/baldwin-city/food-drink/bakeries-desserts/</loc></url>
+  <url><loc>https://uslist.info/kansas/baldwin-city/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/kansas/baldwin-city/home-services/</loc></url>
   <url><loc>https://uslist.info/kansas/baldwin-city/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/kansas/baldwin-city/professional/</loc></url>
@@ -267,6 +268,7 @@
   <url><loc>https://uslist.info/kansas/bel-aire/health/doctors/</loc></url>
   <url><loc>https://uslist.info/kansas/bel-aire/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/kansas/bel-aire/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/kansas/bel-aire/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/kansas/bel-aire/home-services/</loc></url>
   <url><loc>https://uslist.info/kansas/bel-aire/home-services/plumbers/</loc></url>
   <url><loc>https://uslist.info/kansas/bel-aire/professional/</loc></url>
@@ -322,6 +324,7 @@
   <url><loc>https://uslist.info/kansas/bonner-springs/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/kansas/bonner-springs/health/</loc></url>
   <url><loc>https://uslist.info/kansas/bonner-springs/health/dentists/</loc></url>
+  <url><loc>https://uslist.info/kansas/bonner-springs/health/doctors/</loc></url>
   <url><loc>https://uslist.info/kansas/bonner-springs/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/kansas/bonner-springs/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/kansas/bonner-springs/home-services/</loc></url>
@@ -405,6 +408,18 @@
   <url><loc>https://uslist.info/kansas/clay-center/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/kansas/clay-center/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/kansas/clay-center/travel-leisure/hotels/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/automotive/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/food-drink/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/professional/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/shopping/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/kansas/clearwater/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/kansas/coffeyville/</loc></url>
   <url><loc>https://uslist.info/kansas/coffeyville/financial-legal/</loc></url>
   <url><loc>https://uslist.info/kansas/coffeyville/financial-legal/banks/</loc></url>
@@ -799,6 +814,7 @@
   <url><loc>https://uslist.info/kansas/eudora/professional/other-services/</loc></url>
   <url><loc>https://uslist.info/kansas/eudora/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/kansas/eudora/shopping/</loc></url>
+  <url><loc>https://uslist.info/kansas/eudora/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/kansas/eudora/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/kansas/eureka/</loc></url>
   <url><loc>https://uslist.info/kansas/eureka/food-drink/</loc></url>
@@ -849,6 +865,7 @@
   <url><loc>https://uslist.info/kansas/fort-scott/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/kansas/fort-scott/health/</loc></url>
   <url><loc>https://uslist.info/kansas/fort-scott/health/doctors/</loc></url>
+  <url><loc>https://uslist.info/kansas/fort-scott/health/hospitals/</loc></url>
   <url><loc>https://uslist.info/kansas/fort-scott/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/kansas/fort-scott/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/kansas/fort-scott/professional/</loc></url>
@@ -965,6 +982,8 @@
   <url><loc>https://uslist.info/kansas/gardner/health/other-health/</loc></url>
   <url><loc>https://uslist.info/kansas/gardner/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/kansas/gardner/health/veterinarians/</loc></url>
+  <url><loc>https://uslist.info/kansas/gardner/home-services/</loc></url>
+  <url><loc>https://uslist.info/kansas/gardner/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/kansas/gardner/professional/</loc></url>
   <url><loc>https://uslist.info/kansas/gardner/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/kansas/gardner/professional/coworking/</loc></url>
@@ -1022,6 +1041,8 @@
   <url><loc>https://uslist.info/kansas/goddard/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/kansas/goddard/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/kansas/goddard/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/kansas/goddard/health/</loc></url>
+  <url><loc>https://uslist.info/kansas/goddard/health/dentists/</loc></url>
   <url><loc>https://uslist.info/kansas/goddard/professional/</loc></url>
   <url><loc>https://uslist.info/kansas/goddard/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/kansas/goddard/professional/nonprofits/</loc></url>
@@ -1315,7 +1336,6 @@
   <url><loc>https://uslist.info/kansas/hutchinson/automotive/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/automotive/auto-repair/</loc></url>
-  <url><loc>https://uslist.info/kansas/hutchinson/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/automotive/car-rental/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/automotive/gas-stations/</loc></url>
@@ -1349,7 +1369,6 @@
   <url><loc>https://uslist.info/kansas/hutchinson/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/home-services/hvac/</loc></url>
-  <url><loc>https://uslist.info/kansas/hutchinson/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/kansas/hutchinson/professional/</loc></url>
@@ -1780,6 +1799,7 @@
   <url><loc>https://uslist.info/kansas/leawood/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/kansas/leawood/shopping/pet-stores/</loc></url>
   <url><loc>https://uslist.info/kansas/leawood/shopping/sporting-goods/</loc></url>
+  <url><loc>https://uslist.info/kansas/leawood/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/kansas/leawood/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/kansas/leawood/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/kansas/leawood/travel-leisure/hotels/</loc></url>
@@ -1874,6 +1894,7 @@
   <url><loc>https://uslist.info/kansas/liberal/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/kansas/liberal/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/kansas/liberal/home-services/landscaping/</loc></url>
+  <url><loc>https://uslist.info/kansas/liberal/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/kansas/liberal/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/kansas/liberal/professional/</loc></url>
   <url><loc>https://uslist.info/kansas/liberal/professional/civic-government/</loc></url>
@@ -1908,10 +1929,12 @@
   <url><loc>https://uslist.info/kansas/lindsborg/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/automotive/</loc></url>
-  <url><loc>https://uslist.info/kansas/louisburg/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/automotive/car-wash/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/beauty-wellness/hair-beauty/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/financial-legal/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/financial-legal/real-estate/</loc></url>
@@ -1920,11 +1943,18 @@
   <url><loc>https://uslist.info/kansas/louisburg/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/health/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/health/dentists/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/health/veterinarians/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/home-services/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/professional/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/shopping/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/kansas/louisburg/shopping/other-shopping/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/kansas/louisburg/travel-leisure/recreation/</loc></url>
@@ -2326,8 +2356,6 @@
   <url><loc>https://uslist.info/kansas/newton/automotive/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/automotive/auto-parts/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/automotive/car-dealers/</loc></url>
-  <url><loc>https://uslist.info/kansas/newton/beauty-wellness/</loc></url>
-  <url><loc>https://uslist.info/kansas/newton/beauty-wellness/gyms-fitness/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/financial-legal/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/food-drink/</loc></url>
@@ -2354,7 +2382,6 @@
   <url><loc>https://uslist.info/kansas/newton/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/shopping/other-shopping/</loc></url>
-  <url><loc>https://uslist.info/kansas/newton/shopping/pet-stores/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/shopping/thrift-antiques/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/kansas/newton/travel-leisure/arts-entertainment/</loc></url>
@@ -2801,6 +2828,7 @@
   <url><loc>https://uslist.info/kansas/roeland-park/home-services/</loc></url>
   <url><loc>https://uslist.info/kansas/roeland-park/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/kansas/roeland-park/home-services/hvac/</loc></url>
+  <url><loc>https://uslist.info/kansas/roeland-park/home-services/plumbers/</loc></url>
   <url><loc>https://uslist.info/kansas/roeland-park/professional/</loc></url>
   <url><loc>https://uslist.info/kansas/roeland-park/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/kansas/roeland-park/professional/coworking/</loc></url>
@@ -2851,6 +2879,16 @@
   <url><loc>https://uslist.info/kansas/russell/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/kansas/russell/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/kansas/russell/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/food-drink/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/health/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/health/hospitals/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/professional/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/kansas/sabetha/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/kansas/saint-marys/</loc></url>
   <url><loc>https://uslist.info/kansas/saint-marys/automotive/</loc></url>
   <url><loc>https://uslist.info/kansas/saint-marys/automotive/auto-parts/</loc></url>
@@ -2977,6 +3015,7 @@
   <url><loc>https://uslist.info/kansas/shawnee/health/dentists/</loc></url>
   <url><loc>https://uslist.info/kansas/shawnee/health/doctors/</loc></url>
   <url><loc>https://uslist.info/kansas/shawnee/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/kansas/shawnee/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/kansas/shawnee/home-services/</loc></url>
   <url><loc>https://uslist.info/kansas/shawnee/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/kansas/shawnee/home-services/hvac/</loc></url>
@@ -3006,6 +3045,37 @@
   <url><loc>https://uslist.info/kansas/shawnee/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/kansas/shawnee/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/kansas/shawnee/travel-leisure/recreation/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/automotive/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/automotive/gas-stations/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/financial-legal/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/financial-legal/insurance/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/food-drink/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/food-drink/bakeries-desserts/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/food-drink/fast-food/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/food-drink/grocery/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/food-drink/liquor-stores/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/health/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/health/doctors/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/home-services/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/home-services/movers-storage/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/professional/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/professional/nonprofits/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/professional/other-services/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/professional/schools-education/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/shopping/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/shopping/cannabis-vape/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/shopping/department-stores/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/shopping/hardware-garden/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/shopping/thrift-antiques/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/travel-leisure/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/travel-leisure/arts-entertainment/</loc></url>
+  <url><loc>https://uslist.info/kansas/south-hutchinson/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/kansas/spring-hill/</loc></url>
   <url><loc>https://uslist.info/kansas/spring-hill/automotive/</loc></url>
   <url><loc>https://uslist.info/kansas/spring-hill/automotive/auto-repair/</loc></url>
@@ -3288,6 +3358,7 @@
   <url><loc>https://uslist.info/kansas/wichita/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/kansas/wichita/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/kansas/wichita/home-services/electricians/</loc></url>
+  <url><loc>https://uslist.info/kansas/wichita/home-services/hvac/</loc></url>
   <url><loc>https://uslist.info/kansas/wichita/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/kansas/wichita/home-services/plumbers/</loc></url>
   <url><loc>https://uslist.info/kansas/wichita/home-services/roofers/</loc></url>
