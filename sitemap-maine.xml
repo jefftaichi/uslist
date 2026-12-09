@@ -23,9 +23,9 @@
   <url><loc>https://uslist.info/maine/arundel/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/automotive/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/automotive/auto-repair/</loc></url>
+  <url><loc>https://uslist.info/maine/arundel/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/food-drink/</loc></url>
-  <url><loc>https://uslist.info/maine/arundel/food-drink/bakeries-desserts/</loc></url>
-  <url><loc>https://uslist.info/maine/arundel/food-drink/restaurants/</loc></url>
+  <url><loc>https://uslist.info/maine/arundel/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/professional/</loc></url>
@@ -34,7 +34,6 @@
   <url><loc>https://uslist.info/maine/arundel/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/travel-leisure/arts-entertainment/</loc></url>
-  <url><loc>https://uslist.info/maine/arundel/travel-leisure/hotels/</loc></url>
   <url><loc>https://uslist.info/maine/arundel/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/maine/auburn/</loc></url>
   <url><loc>https://uslist.info/maine/auburn/automotive/</loc></url>
@@ -61,6 +60,7 @@
   <url><loc>https://uslist.info/maine/auburn/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/auburn/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/maine/auburn/home-services/electricians/</loc></url>
+  <url><loc>https://uslist.info/maine/auburn/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/maine/auburn/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/maine/auburn/professional/</loc></url>
   <url><loc>https://uslist.info/maine/auburn/professional/civic-government/</loc></url>
@@ -115,6 +115,7 @@
   <url><loc>https://uslist.info/maine/augusta/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/maine/augusta/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/augusta/home-services/cleaning-laundry/</loc></url>
+  <url><loc>https://uslist.info/maine/augusta/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/augusta/home-services/electricians/</loc></url>
   <url><loc>https://uslist.info/maine/augusta/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/maine/augusta/professional/</loc></url>
@@ -325,7 +326,6 @@
   <url><loc>https://uslist.info/maine/belfast/shopping/art-craft-supplies/</loc></url>
   <url><loc>https://uslist.info/maine/belfast/shopping/bikes/</loc></url>
   <url><loc>https://uslist.info/maine/belfast/shopping/books-music/</loc></url>
-  <url><loc>https://uslist.info/maine/belfast/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/maine/belfast/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/maine/belfast/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/maine/belfast/shopping/electronics/</loc></url>
@@ -426,7 +426,6 @@
   <url><loc>https://uslist.info/maine/biddeford/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/maine/biddeford/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/biddeford/home-services/contractors/</loc></url>
-  <url><loc>https://uslist.info/maine/biddeford/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/maine/biddeford/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/maine/biddeford/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/maine/biddeford/professional/</loc></url>
@@ -501,7 +500,6 @@
   <url><loc>https://uslist.info/maine/boothbay/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/maine/boothbay/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/maine/boothbay/food-drink/coffee-cafes/</loc></url>
-  <url><loc>https://uslist.info/maine/boothbay/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/maine/boothbay/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/maine/boothbay/food-drink/liquor-stores/</loc></url>
   <url><loc>https://uslist.info/maine/boothbay/food-drink/restaurants/</loc></url>
@@ -796,6 +794,8 @@
   <url><loc>https://uslist.info/maine/camden/health/</loc></url>
   <url><loc>https://uslist.info/maine/camden/health/doctors/</loc></url>
   <url><loc>https://uslist.info/maine/camden/health/pharmacies/</loc></url>
+  <url><loc>https://uslist.info/maine/camden/home-services/</loc></url>
+  <url><loc>https://uslist.info/maine/camden/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/camden/professional/</loc></url>
   <url><loc>https://uslist.info/maine/camden/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/maine/camden/professional/nonprofits/</loc></url>
@@ -993,6 +993,7 @@
   <url><loc>https://uslist.info/maine/dover-foxcroft/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/maine/dover-foxcroft/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/maine/dover-foxcroft/home-services/</loc></url>
+  <url><loc>https://uslist.info/maine/dover-foxcroft/home-services/cleaning-laundry/</loc></url>
   <url><loc>https://uslist.info/maine/dover-foxcroft/home-services/landscaping/</loc></url>
   <url><loc>https://uslist.info/maine/dover-foxcroft/professional/</loc></url>
   <url><loc>https://uslist.info/maine/dover-foxcroft/professional/civic-government/</loc></url>
@@ -1147,6 +1148,8 @@
   <url><loc>https://uslist.info/maine/falmouth/health/doctors/</loc></url>
   <url><loc>https://uslist.info/maine/falmouth/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/maine/falmouth/health/veterinarians/</loc></url>
+  <url><loc>https://uslist.info/maine/falmouth/home-services/</loc></url>
+  <url><loc>https://uslist.info/maine/falmouth/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/falmouth/professional/</loc></url>
   <url><loc>https://uslist.info/maine/falmouth/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/maine/falmouth/professional/coworking/</loc></url>
@@ -1426,6 +1429,7 @@
   <url><loc>https://uslist.info/maine/gorham/health/other-health/</loc></url>
   <url><loc>https://uslist.info/maine/gorham/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/maine/gorham/home-services/</loc></url>
+  <url><loc>https://uslist.info/maine/gorham/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/gorham/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/maine/gorham/professional/</loc></url>
   <url><loc>https://uslist.info/maine/gorham/professional/civic-government/</loc></url>
@@ -1566,6 +1570,7 @@
   <url><loc>https://uslist.info/maine/hampden/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/maine/harpswell/</loc></url>
   <url><loc>https://uslist.info/maine/harpswell/food-drink/</loc></url>
+  <url><loc>https://uslist.info/maine/harpswell/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/maine/harpswell/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/maine/harpswell/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/maine/harpswell/professional/</loc></url>
@@ -1598,6 +1603,7 @@
   <url><loc>https://uslist.info/maine/holden/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/maine/holden/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/holden/home-services/hvac/</loc></url>
+  <url><loc>https://uslist.info/maine/holden/home-services/other-home-services/</loc></url>
   <url><loc>https://uslist.info/maine/holden/professional/</loc></url>
   <url><loc>https://uslist.info/maine/holden/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/maine/holden/professional/nonprofits/</loc></url>
@@ -1666,7 +1672,6 @@
   <url><loc>https://uslist.info/maine/kennebunk/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/automotive/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/automotive/auto-parts/</loc></url>
-  <url><loc>https://uslist.info/maine/kennebunk/automotive/car-dealers/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/automotive/gas-stations/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/beauty-wellness/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/beauty-wellness/hair-beauty/</loc></url>
@@ -1682,7 +1687,6 @@
   <url><loc>https://uslist.info/maine/kennebunk/health/doctors/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/home-services/contractors/</loc></url>
-  <url><loc>https://uslist.info/maine/kennebunk/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/professional/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunk/professional/nonprofits/</loc></url>
@@ -1698,6 +1702,7 @@
   <url><loc>https://uslist.info/maine/kennebunkport/financial-legal/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunkport/financial-legal/banks/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunkport/food-drink/</loc></url>
+  <url><loc>https://uslist.info/maine/kennebunkport/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunkport/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunkport/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/maine/kennebunkport/food-drink/fast-food/</loc></url>
@@ -1750,6 +1755,7 @@
   <url><loc>https://uslist.info/maine/kittery/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/maine/kittery/shopping/</loc></url>
   <url><loc>https://uslist.info/maine/kittery/shopping/art-craft-supplies/</loc></url>
+  <url><loc>https://uslist.info/maine/kittery/shopping/cannabis-vape/</loc></url>
   <url><loc>https://uslist.info/maine/kittery/shopping/clothing/</loc></url>
   <url><loc>https://uslist.info/maine/kittery/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/maine/kittery/shopping/furniture-home/</loc></url>
@@ -1809,6 +1815,7 @@
   <url><loc>https://uslist.info/maine/lewiston/health/veterinarians/</loc></url>
   <url><loc>https://uslist.info/maine/lewiston/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/lewiston/home-services/cleaning-laundry/</loc></url>
+  <url><loc>https://uslist.info/maine/lewiston/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/lewiston/home-services/roofers/</loc></url>
   <url><loc>https://uslist.info/maine/lewiston/professional/</loc></url>
   <url><loc>https://uslist.info/maine/lewiston/professional/civic-government/</loc></url>
@@ -1943,10 +1950,7 @@
   <url><loc>https://uslist.info/maine/lyman/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/maine/lyman/shopping/</loc></url>
   <url><loc>https://uslist.info/maine/lyman/shopping/department-stores/</loc></url>
-  <url><loc>https://uslist.info/maine/lyman/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/maine/lyman/shopping/sporting-goods/</loc></url>
-  <url><loc>https://uslist.info/maine/lyman/travel-leisure/</loc></url>
-  <url><loc>https://uslist.info/maine/lyman/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/maine/madawaska/</loc></url>
   <url><loc>https://uslist.info/maine/madawaska/automotive/</loc></url>
   <url><loc>https://uslist.info/maine/madawaska/automotive/auto-parts/</loc></url>
@@ -2359,6 +2363,7 @@
   <url><loc>https://uslist.info/maine/old-orchard-beach/health/doctors/</loc></url>
   <url><loc>https://uslist.info/maine/old-orchard-beach/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/maine/old-orchard-beach/home-services/</loc></url>
+  <url><loc>https://uslist.info/maine/old-orchard-beach/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/old-orchard-beach/home-services/movers-storage/</loc></url>
   <url><loc>https://uslist.info/maine/old-orchard-beach/professional/</loc></url>
   <url><loc>https://uslist.info/maine/old-orchard-beach/professional/civic-government/</loc></url>
@@ -2561,6 +2566,7 @@
   <url><loc>https://uslist.info/maine/poland/food-drink/restaurants/</loc></url>
   <url><loc>https://uslist.info/maine/poland/professional/</loc></url>
   <url><loc>https://uslist.info/maine/poland/professional/civic-government/</loc></url>
+  <url><loc>https://uslist.info/maine/poland/professional/nonprofits/</loc></url>
   <url><loc>https://uslist.info/maine/poland/professional/schools-education/</loc></url>
   <url><loc>https://uslist.info/maine/poland/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/maine/poland/travel-leisure/arts-entertainment/</loc></url>
@@ -2800,6 +2806,7 @@
   <url><loc>https://uslist.info/maine/rockland/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/maine/rockland/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/rockland/home-services/cleaning-laundry/</loc></url>
+  <url><loc>https://uslist.info/maine/rockland/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/rockland/home-services/repair-shops/</loc></url>
   <url><loc>https://uslist.info/maine/rockland/professional/</loc></url>
   <url><loc>https://uslist.info/maine/rockland/professional/civic-government/</loc></url>
@@ -3286,6 +3293,7 @@
   <url><loc>https://uslist.info/maine/topsham/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/maine/topsham/financial-legal/real-estate/</loc></url>
   <url><loc>https://uslist.info/maine/topsham/food-drink/</loc></url>
+  <url><loc>https://uslist.info/maine/topsham/food-drink/bakeries-desserts/</loc></url>
   <url><loc>https://uslist.info/maine/topsham/food-drink/bars-nightlife/</loc></url>
   <url><loc>https://uslist.info/maine/topsham/food-drink/coffee-cafes/</loc></url>
   <url><loc>https://uslist.info/maine/topsham/food-drink/fast-food/</loc></url>
@@ -3321,8 +3329,13 @@
   <url><loc>https://uslist.info/maine/turner/</loc></url>
   <url><loc>https://uslist.info/maine/turner/automotive/</loc></url>
   <url><loc>https://uslist.info/maine/turner/automotive/car-dealers/</loc></url>
+  <url><loc>https://uslist.info/maine/turner/beauty-wellness/</loc></url>
+  <url><loc>https://uslist.info/maine/turner/beauty-wellness/hair-beauty/</loc></url>
+  <url><loc>https://uslist.info/maine/turner/beauty-wellness/spas-massage/</loc></url>
   <url><loc>https://uslist.info/maine/turner/financial-legal/</loc></url>
   <url><loc>https://uslist.info/maine/turner/financial-legal/banks/</loc></url>
+  <url><loc>https://uslist.info/maine/turner/financial-legal/insurance/</loc></url>
+  <url><loc>https://uslist.info/maine/turner/financial-legal/lawyers/</loc></url>
   <url><loc>https://uslist.info/maine/turner/food-drink/</loc></url>
   <url><loc>https://uslist.info/maine/turner/food-drink/fast-food/</loc></url>
   <url><loc>https://uslist.info/maine/turner/food-drink/grocery/</loc></url>
@@ -3358,8 +3371,6 @@
   <url><loc>https://uslist.info/maine/warren/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/maine/warren/travel-leisure/recreation/</loc></url>
   <url><loc>https://uslist.info/maine/waterboro/</loc></url>
-  <url><loc>https://uslist.info/maine/waterboro/automotive/</loc></url>
-  <url><loc>https://uslist.info/maine/waterboro/automotive/auto-repair/</loc></url>
   <url><loc>https://uslist.info/maine/waterboro/food-drink/</loc></url>
   <url><loc>https://uslist.info/maine/waterboro/food-drink/grocery/</loc></url>
   <url><loc>https://uslist.info/maine/waterboro/professional/</loc></url>
@@ -3446,7 +3457,7 @@
   <url><loc>https://uslist.info/maine/wells/shopping/</loc></url>
   <url><loc>https://uslist.info/maine/wells/shopping/department-stores/</loc></url>
   <url><loc>https://uslist.info/maine/wells/shopping/gifts-florists/</loc></url>
-  <url><loc>https://uslist.info/maine/wells/shopping/other-shopping/</loc></url>
+  <url><loc>https://uslist.info/maine/wells/shopping/hardware-garden/</loc></url>
   <url><loc>https://uslist.info/maine/wells/travel-leisure/</loc></url>
   <url><loc>https://uslist.info/maine/wells/travel-leisure/arts-entertainment/</loc></url>
   <url><loc>https://uslist.info/maine/wells/travel-leisure/hotels/</loc></url>
@@ -3608,6 +3619,7 @@
   <url><loc>https://uslist.info/maine/winslow/health/pharmacies/</loc></url>
   <url><loc>https://uslist.info/maine/winslow/home-services/</loc></url>
   <url><loc>https://uslist.info/maine/winslow/home-services/cleaning-laundry/</loc></url>
+  <url><loc>https://uslist.info/maine/winslow/home-services/contractors/</loc></url>
   <url><loc>https://uslist.info/maine/winslow/professional/</loc></url>
   <url><loc>https://uslist.info/maine/winslow/professional/civic-government/</loc></url>
   <url><loc>https://uslist.info/maine/winslow/professional/nonprofits/</loc></url>
